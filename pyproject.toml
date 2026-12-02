@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "singapore-traffic-forecasting"
+version = "0.1.0"
+description = "Multivariate road-sensor speed forecasting with Pandas and PyTorch"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "torch>=2.1",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7.0"]
+dashboard = ["streamlit>=1.48", "requests>=2.31"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
